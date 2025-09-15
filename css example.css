@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            p {
+                text-align: center;
+                color: aqua;
+            }
+            #head{
+                text-align: left;
+                color: blue
+            }
+            .class1
+            {
+                text-align: center;
+                color: chartreuse;
+            }
+            h1,h2,h3,h4,h5,h6{
+                text-align: end;
+                color: gold;
+            }
+            *{
+            
+                color: black;
+                text-transform: uppercase;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>this is heading</h1>
+        <p>this is para</p>
+        <p id="head">this is para with id</p>
+        <b class="class1">used class selector</b>
+        <b>this is universal selector</b>
+    </body>
+</html>
